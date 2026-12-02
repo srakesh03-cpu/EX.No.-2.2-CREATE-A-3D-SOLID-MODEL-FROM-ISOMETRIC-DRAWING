@@ -123,7 +123,7 @@ Autodesk Hole documentation
 Use Modify → Fillet.
 Apply a small radius, such as 1–2 mm, to selected outer edges.
 Apply an appearance using Modify → Appearance.
-Save the design.
+Save the design..
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
