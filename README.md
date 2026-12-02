@@ -105,6 +105,9 @@ Autodesk Hole documentation
 5.	Click again to place the TRIANGLE.
 6.	Click Finish Sketch after completing.
 
+<img width="1157" height="597" alt="Screenshot 2026-12-02 115512" src="https://github.com/user-attachments/assets/da0cf490-252e-4d87-aaaa-3b65061e77a3" />
+
+
 ## STEP-10: 
 7. Create the triangular gusset
 1. Select Construct → Offset Plane.
@@ -123,12 +126,18 @@ Autodesk Hole documentation
 Use Modify → Fillet.
 Apply a small radius, such as 1–2 mm, to selected outer edges.
 Apply an appearance using Modify → Appearance.
-Save the design..
+Save the design.
+
+<img width="945" height="546" alt="Screenshot 2026-12-02 115814" src="https://github.com/user-attachments/assets/cd5300fe-3d59-4481-b233-356c94452bb1" />
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+
+<img width="1082" height="615" alt="Screenshot 2026-12-02 115112" src="https://github.com/user-attachments/assets/48631408-44b5-488b-aabf-2ae8a9b740e1" />
+
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
