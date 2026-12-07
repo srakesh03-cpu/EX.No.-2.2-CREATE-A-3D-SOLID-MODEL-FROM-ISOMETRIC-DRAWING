@@ -136,6 +136,8 @@ Save the design.
 
 Output:
 
+<img width="1131" height="782" alt="Screenshot 2026-12-07 142407" src="https://github.com/user-attachments/assets/6e029b31-1b67-4f8c-92b9-500f8560daf2" />
+
 <img width="1082" height="615" alt="Screenshot 2026-12-02 115112" src="https://github.com/user-attachments/assets/48631408-44b5-488b-aabf-2ae8a9b740e1" />
 
 
